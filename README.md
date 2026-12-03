@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # EduTrack – Student Management System
 
 **EduTrack** is a modern full‑stack student management application built with:
@@ -1569,4 +1569,4 @@ This project provides hands-on experience with:
 **Project: StudentHub – Free Online Learning Platform**
 
 **Deployment Platform: Amazon Web Services (AWS)**
->>>>>>> origin1/main
+
